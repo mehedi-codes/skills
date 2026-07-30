@@ -1,3 +1,8 @@
+---
+name: mehedi-code-style
+description: Mehedi's personal TypeScript/React code style conventions — naming, imports, components, state management, error handling, and Tailwind practices
+---
+
 # Code Style (TypeScript / React)
 
 Invoked when the user asks about code conventions, wants files written in the project's style, or says "code style", "my style", "follow the style".
